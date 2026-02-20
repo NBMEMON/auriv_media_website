@@ -39,7 +39,7 @@ export default function ServicesPage() {
               return (
                 <motion.div key={service.id} variants={fadeInUp}>
                   <Link href={`/services/${service.slug}`}>
-                    <div className="group p-8 rounded-2xl bg-white border border-border shadow-soft hover:shadow-glow transition-all duration-300 hover:-translate-y-1">
+                    <div className="group p-8 rounded-2xl bg-background border border-border shadow-soft dark:shadow-soft-dark hover:shadow-glow transition-all duration-300 hover:-translate-y-1">
                       {Icon && (
                         <div className="w-12 h-12 rounded-xl bg-gradient-primary flex items-center justify-center mb-6">
                           <Icon className="h-6 w-6 text-white" />

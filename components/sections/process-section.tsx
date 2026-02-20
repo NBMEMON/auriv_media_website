@@ -49,8 +49,8 @@ export function ProcessSection() {
           className="relative flex flex-col lg:flex-row gap-8 lg:gap-0"
         >
           {/* Connecting line - horizontal on desktop, vertical on mobile */}
-          <div className="hidden lg:block absolute top-10 left-[calc(12.5%+1rem)] right-[calc(12.5%+1rem)] h-px bg-gradient-to-r from-purple-200 via-purple-300 to-purple-200" />
-          <div className="lg:hidden absolute top-0 bottom-0 left-[1.65rem] w-px bg-gradient-to-b from-purple-200 via-purple-300 to-purple-200" />
+          <div className="hidden lg:block absolute top-10 left-[calc(12.5%+1rem)] right-[calc(12.5%+1rem)] h-px bg-gradient-to-r from-purple-300/40 via-purple-400/60 to-purple-300/40 dark:from-purple-800/40 dark:via-purple-600/60 dark:to-purple-800/40" />
+          <div className="lg:hidden absolute top-0 bottom-0 left-[1.65rem] w-px bg-gradient-to-b from-purple-300/40 via-purple-400/60 to-purple-300/40 dark:from-purple-800/40 dark:via-purple-600/60 dark:to-purple-800/40" />
 
           {steps.map((step) => (
             <motion.div

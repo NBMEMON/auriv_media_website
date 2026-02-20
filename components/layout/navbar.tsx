@@ -2,11 +2,13 @@
 
 import { useState, useEffect } from 'react'
 import Link from 'next/link'
+import Image from 'next/image'
 import { motion, AnimatePresence } from 'framer-motion'
 import { Menu, X, ChevronDown } from 'lucide-react'
 import { cn } from '@/lib/utils'
 import { mainNavigation } from '@/data/navigation'
 import { Button } from '@/components/ui/button'
+import { ThemeToggle } from '@/components/ui/theme-toggle'
 
 export function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false)
@@ -24,15 +26,15 @@ export function Navbar() {
       className={cn(
         'fixed top-0 left-0 right-0 z-50 transition-all duration-300',
         isScrolled
-          ? 'bg-white/95 backdrop-blur-md shadow-nav'
-          : 'bg-white'
+          ? 'bg-background/95 backdrop-blur-md shadow-nav dark:shadow-nav-dark'
+          : 'bg-background'
       )}
     >
       <nav className="mx-auto max-w-container px-4 sm:px-6 lg:px-8">
         <div className="flex h-18 items-center justify-between">
           {/* Logo */}
-          <Link href="/" className="text-h4 font-bold text-foreground" aria-label="Auriv Media — Home">
-            Auriv<span className="gradient-text">Media</span>
+          <Link href="/" aria-label="Auriv Media — Home">
+            <Image src="/images/auriv logo.png" alt="Auriv Media" width={540} height={120} className="h-22 w-auto" priority />
           </Link>
 
           {/* Desktop Navigation */}
@@ -65,13 +67,13 @@ export function Navbar() {
                           animate={{ opacity: 1, y: 0 }}
                           exit={{ opacity: 0, y: 8 }}
                           transition={{ duration: 0.2 }}
-                          className="absolute top-full left-0 mt-2 w-64 bg-white rounded-xl shadow-soft border border-border overflow-hidden"
+                          className="absolute top-full left-0 mt-2 w-64 bg-background rounded-xl shadow-soft dark:shadow-soft-dark border border-border overflow-hidden"
                         >
                           {item.children.map((child) => (
                             <Link
                               key={child.href}
                               href={child.href}
-                              className="block px-4 py-3 text-body-sm text-secondary hover:bg-gray-50 hover:text-foreground transition-colors"
+                              className="block px-4 py-3 text-body-sm text-secondary hover:bg-surface hover:text-foreground transition-colors"
                             >
                               {child.label}
                             </Link>
@@ -90,19 +92,23 @@ export function Navbar() {
                 )}
               </div>
             ))}
+            <ThemeToggle />
             <Button href="/book-call" size="sm">
               Book a Call
             </Button>
           </div>
 
           {/* Mobile Menu Toggle */}
-          <button
-            className="lg:hidden p-2 text-foreground"
-            onClick={() => setIsMobileOpen(!isMobileOpen)}
-            aria-label={isMobileOpen ? 'Close menu' : 'Open menu'}
-          >
-            {isMobileOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
-          </button>
+          <div className="flex items-center gap-3 lg:hidden">
+            <ThemeToggle />
+            <button
+              className="p-2 text-foreground"
+              onClick={() => setIsMobileOpen(!isMobileOpen)}
+              aria-label={isMobileOpen ? 'Close menu' : 'Open menu'}
+            >
+              {isMobileOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
+            </button>
+          </div>
         </div>
       </nav>
 
@@ -114,7 +120,7 @@ export function Navbar() {
             animate={{ opacity: 1, height: 'auto' }}
             exit={{ opacity: 0, height: 0 }}
             transition={{ duration: 0.3 }}
-            className="lg:hidden bg-white border-t border-border overflow-hidden"
+            className="lg:hidden bg-background border-t border-border overflow-hidden"
           >
             <div className="px-4 py-4 space-y-2">
               {mainNavigation.map((item) => (

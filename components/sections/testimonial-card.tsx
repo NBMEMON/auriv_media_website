@@ -25,11 +25,11 @@ export function TestimonialCard({
     <motion.div
       variants={fadeInUp}
       className={cn(
-        'bg-white rounded-2xl border border-gray-100 p-6 md:p-8 flex flex-col',
+        'bg-background rounded-2xl border border-border p-6 md:p-8 flex flex-col',
         className
       )}
     >
-      <Quote className="w-8 h-8 text-purple-300 mb-4 flex-shrink-0" />
+      <Quote className="w-8 h-8 text-purple-400 dark:text-purple-500 mb-4 flex-shrink-0" />
       <blockquote className="text-foreground text-sm md:text-base leading-relaxed flex-1">
         &ldquo;{quote}&rdquo;
       </blockquote>

@@ -29,7 +29,7 @@ export function ProblemSection({ title, description, painPoints }: ProblemSectio
             <motion.div
               key={i}
               variants={fadeInUp}
-              className="flex items-start gap-3 p-4 rounded-xl bg-red-50/50 border border-red-100"
+              className="flex items-start gap-3 p-4 rounded-xl bg-red-500/5 border border-red-500/10 dark:bg-red-500/10 dark:border-red-500/20"
             >
               <AlertCircle className="h-5 w-5 text-red-400 mt-0.5 flex-shrink-0" />
               <p className="text-body text-secondary">{point}</p>

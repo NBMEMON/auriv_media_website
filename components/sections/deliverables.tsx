@@ -29,7 +29,7 @@ export function Deliverables({ items }: DeliverablesProps) {
             <motion.div
               key={i}
               variants={fadeInUp}
-              className="p-6 rounded-2xl bg-white border border-border shadow-soft"
+              className="p-6 rounded-2xl bg-background border border-border shadow-soft dark:shadow-soft-dark"
             >
               <div className="w-10 h-10 rounded-xl bg-gradient-primary flex items-center justify-center text-white font-bold text-body-sm mb-4">
                 {String(i + 1).padStart(2, '0')}

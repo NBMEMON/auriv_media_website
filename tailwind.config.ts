@@ -6,19 +6,21 @@ const config: Config = {
     "./components/**/*.{js,ts,jsx,tsx,mdx}",
     "./app/**/*.{js,ts,jsx,tsx,mdx}",
   ],
+  darkMode: 'class',
   theme: {
     extend: {
       colors: {
-        background: "#FFFFFF",
-        foreground: "#111827",
+        background: "var(--color-background)",
+        foreground: "var(--color-foreground)",
         primary: {
           DEFAULT: "#5B21B6",
           light: "#9333EA",
           dark: "#4C1D95",
         },
-        secondary: "#4B5563",
-        muted: "#9CA3AF",
-        border: "#E5E7EB",
+        secondary: "var(--color-secondary)",
+        muted: "var(--color-muted)",
+        border: "var(--color-border)",
+        surface: "var(--color-surface)",
       },
       fontFamily: {
         sans: ['var(--font-plus-jakarta)', 'system-ui', 'sans-serif'],
@@ -47,9 +49,11 @@ const config: Config = {
       },
       boxShadow: {
         'soft': '0 2px 15px -3px rgba(0, 0, 0, 0.07), 0 10px 20px -2px rgba(0, 0, 0, 0.04)',
+        'soft-dark': '0 2px 15px -3px rgba(0, 0, 0, 0.3), 0 10px 20px -2px rgba(0, 0, 0, 0.2)',
         'glow': '0 0 20px rgba(147, 51, 234, 0.3)',
         'glow-lg': '0 0 40px rgba(147, 51, 234, 0.4)',
         'nav': '0 1px 3px 0 rgba(0, 0, 0, 0.1)',
+        'nav-dark': '0 1px 3px 0 rgba(0, 0, 0, 0.4)',
       },
       backgroundImage: {
         'gradient-primary': 'linear-gradient(135deg, #5B21B6, #9333EA)',

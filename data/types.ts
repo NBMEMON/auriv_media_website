@@ -79,6 +79,17 @@ export interface ContactSubmission {
   message: string
 }
 
+export interface BookingSubmission {
+  name: string
+  email: string
+  phone: string
+  businessName: string
+  serviceInterest: string
+  preferredDate: string
+  preferredTime: string
+  description: string
+}
+
 export interface NavigationItem {
   label: string
   href: string
@@ -93,7 +104,7 @@ export interface SiteConfig {
   email: string
   whatsappNumber: string
   whatsappMessage: string
-  calendlyUrl: string
+  bookingWhatsappMessage: string
   socialLinks?: {
     instagram?: string
     facebook?: string

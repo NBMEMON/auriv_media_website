@@ -22,7 +22,7 @@ const variants = {
   secondary:
     'border-2 border-primary text-primary hover:bg-primary/5',
   ghost:
-    'text-secondary hover:text-foreground hover:bg-gray-100',
+    'text-secondary hover:text-foreground hover:bg-surface',
 }
 
 const sizes = {

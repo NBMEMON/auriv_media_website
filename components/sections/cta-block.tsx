@@ -4,6 +4,7 @@ import { motion } from 'framer-motion'
 import { Container } from '@/components/layout/container'
 import { SectionWrapper } from '@/components/layout/section-wrapper'
 import { Button } from '@/components/ui/button'
+import { CTABackground } from '@/components/illustrations/cta-illustration'
 import { fadeInUp, viewportConfig } from '@/lib/animations'
 
 interface CTABlockProps {
@@ -22,6 +23,7 @@ export function CTABlock({
   return (
     <SectionWrapper className="relative overflow-hidden">
       <div className="absolute inset-0 bg-gradient-radial-glow opacity-50" />
+      <CTABackground />
       <Container className="relative text-center">
         <motion.div
           initial="hidden"

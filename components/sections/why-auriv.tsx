@@ -4,6 +4,7 @@ import { motion } from 'framer-motion'
 import { Container } from '@/components/layout/container'
 import { SectionWrapper } from '@/components/layout/section-wrapper'
 import { SectionHeader } from '@/components/sections/section-header'
+import { FloatingShapes } from '@/components/illustrations/floating-shapes'
 import { fadeInUp, staggerContainer, viewportConfig } from '@/lib/animations'
 import { Sparkles, TrendingUp, Zap, Shield } from 'lucide-react'
 
@@ -36,8 +37,9 @@ const differentiators = [
 
 export function WhyAuriv() {
   return (
-    <SectionWrapper id="why-auriv" className="bg-gray-50/50">
-      <Container>
+    <SectionWrapper id="why-auriv" className="bg-surface/50 relative">
+      <FloatingShapes variant="sparse" />
+      <Container className="relative">
         <SectionHeader
           title="Why Auriv Media"
           subtitle="What sets us apart from every other agency."
@@ -55,7 +57,7 @@ export function WhyAuriv() {
               variants={fadeInUp}
               className="text-center"
             >
-              <div className="mx-auto mb-5 inline-flex items-center justify-center w-14 h-14 rounded-2xl bg-purple-50 text-purple-700">
+              <div className="mx-auto mb-5 inline-flex items-center justify-center w-14 h-14 rounded-2xl bg-primary/10 text-primary-light">
                 <item.icon className="w-7 h-7" />
               </div>
               <h3 className="text-lg font-semibold text-foreground mb-2">

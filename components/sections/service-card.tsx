@@ -35,7 +35,7 @@ export function ServiceCard({
       variants={fadeInUp}
       whileHover={hoverLift}
       className={cn(
-        'group relative bg-white rounded-2xl shadow-soft border border-gray-100 p-6 md:p-8 transition-shadow duration-300 hover:shadow-lg',
+        'group relative bg-background rounded-2xl shadow-soft dark:shadow-soft-dark border border-border p-6 md:p-8 transition-shadow duration-300 hover:shadow-lg',
         className
       )}
     >
@@ -45,7 +45,7 @@ export function ServiceCard({
         </div>
         <h3 className="text-lg font-semibold text-foreground mb-2">{name}</h3>
         <p className="text-secondary text-sm leading-relaxed">{description}</p>
-        <span className="mt-4 inline-flex items-center text-sm font-medium text-purple-700 group-hover:text-purple-900 transition-colors">
+        <span className="mt-4 inline-flex items-center text-sm font-medium text-primary-light dark:text-purple-400 group-hover:text-primary transition-colors">
           Learn more
           <svg
             className="ml-1 w-4 h-4 transition-transform group-hover:translate-x-1"

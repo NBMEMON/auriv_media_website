@@ -14,7 +14,7 @@ export function CaseStudyPreview() {
   const featured = caseStudies.filter((cs) => cs.featured)
 
   return (
-    <SectionWrapper id="case-studies" className="bg-gray-50/50">
+    <SectionWrapper id="case-studies" className="bg-surface/50">
       <Container>
         <SectionHeader
           title="Results That Speak"
@@ -47,7 +47,7 @@ export function CaseStudyPreview() {
         >
           <Link
             href="/case-studies"
-            className="inline-flex items-center gap-2 text-sm font-semibold text-purple-700 hover:text-purple-900 transition-colors"
+            className="inline-flex items-center gap-2 text-sm font-semibold text-primary-light dark:text-purple-400 hover:text-primary transition-colors"
           >
             View All Case Studies
             <ArrowRight className="w-4 h-4" />

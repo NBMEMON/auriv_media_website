@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import Image from 'next/image'
 import { Mail, Phone, Instagram, Facebook, Linkedin } from 'lucide-react'
 import { Container } from '@/components/layout/container'
 import { footerNavigation } from '@/data/navigation'
@@ -8,15 +9,15 @@ export function Footer() {
   const whatsappUrl = `https://wa.me/${siteConfig.whatsappNumber.replace(/\+/g, '')}?text=${encodeURIComponent(siteConfig.whatsappMessage)}`
 
   return (
-    <footer className="bg-foreground text-white">
+    <footer className="bg-surface border-t border-border">
       <Container className="py-16">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
           {/* Brand */}
           <div>
-            <Link href="/" className="text-h4 font-bold" aria-label="Auriv Media — Home">
-              Auriv<span className="text-primary-light">Media</span>
+            <Link href="/" aria-label="Auriv Media — Home">
+              <Image src="/images/auriv logo.png" alt="Auriv Media" width={140} height={40} className="h-10 w-auto" />
             </Link>
-            <p className="mt-4 text-body-sm text-gray-400 max-w-xs">
+            <p className="mt-4 text-body-sm text-muted max-w-xs">
               {siteConfig.tagline}. Helping ecommerce and modern businesses in
               Pakistan grow strategically.
             </p>
@@ -24,13 +25,13 @@ export function Footer() {
 
           {/* Navigation */}
           <div>
-            <h3 className="text-body font-semibold mb-4">Quick Links</h3>
+            <h3 className="text-body font-semibold text-foreground mb-4">Quick Links</h3>
             <ul className="space-y-2">
               {footerNavigation.map((item) => (
                 <li key={item.href}>
                   <Link
                     href={item.href}
-                    className="text-body-sm text-gray-400 hover:text-white transition-colors"
+                    className="text-body-sm text-muted hover:text-foreground transition-colors"
                   >
                     {item.label}
                   </Link>
@@ -41,12 +42,12 @@ export function Footer() {
 
           {/* Contact */}
           <div>
-            <h3 className="text-body font-semibold mb-4">Get in Touch</h3>
+            <h3 className="text-body font-semibold text-foreground mb-4">Get in Touch</h3>
             <ul className="space-y-3">
               <li>
                 <a
                   href={`mailto:${siteConfig.email}`}
-                  className="flex items-center gap-2 text-body-sm text-gray-400 hover:text-white transition-colors"
+                  className="flex items-center gap-2 text-body-sm text-muted hover:text-foreground transition-colors"
                 >
                   <Mail className="h-4 w-4" />
                   {siteConfig.email}
@@ -57,7 +58,7 @@ export function Footer() {
                   href={whatsappUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-center gap-2 text-body-sm text-gray-400 hover:text-white transition-colors"
+                  className="flex items-center gap-2 text-body-sm text-muted hover:text-foreground transition-colors"
                 >
                   <Phone className="h-4 w-4" />
                   WhatsApp
@@ -72,7 +73,7 @@ export function Footer() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="Instagram"
-                  className="text-gray-400 hover:text-white transition-colors"
+                  className="text-muted hover:text-foreground transition-colors"
                 >
                   <Instagram className="h-5 w-5" />
                 </a>
@@ -83,7 +84,7 @@ export function Footer() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="Facebook"
-                  className="text-gray-400 hover:text-white transition-colors"
+                  className="text-muted hover:text-foreground transition-colors"
                 >
                   <Facebook className="h-5 w-5" />
                 </a>
@@ -94,7 +95,7 @@ export function Footer() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="LinkedIn"
-                  className="text-gray-400 hover:text-white transition-colors"
+                  className="text-muted hover:text-foreground transition-colors"
                 >
                   <Linkedin className="h-5 w-5" />
                 </a>
@@ -103,8 +104,8 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="mt-12 pt-8 border-t border-gray-800 text-center">
-          <p className="text-body-sm text-gray-500">
+        <div className="mt-12 pt-8 border-t border-border text-center">
+          <p className="text-body-sm text-muted">
             &copy; {new Date().getFullYear()} {siteConfig.name}. All rights reserved.
           </p>
         </div>

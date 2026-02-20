@@ -22,7 +22,7 @@ export function FAQAccordion({ items, className }: FAQAccordionProps) {
           className="border border-border rounded-xl overflow-hidden"
         >
           <AccordionPrimitive.Header>
-            <AccordionPrimitive.Trigger className="flex w-full items-center justify-between px-6 py-4 text-left font-semibold text-foreground hover:bg-gray-50 transition-colors duration-200 group">
+            <AccordionPrimitive.Trigger className="flex w-full items-center justify-between px-6 py-4 text-left font-semibold text-foreground hover:bg-surface transition-colors duration-200 group">
               <span>{item.question}</span>
               <ChevronDown
                 className="h-5 w-5 text-secondary transition-transform duration-300 group-data-[state=open]:rotate-180"

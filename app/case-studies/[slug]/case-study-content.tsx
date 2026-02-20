@@ -44,7 +44,7 @@ export function CaseStudyContent({ study }: CaseStudyContentProps) {
       <SectionWrapper className="py-8">
         <Container>
           <div
-            className="aspect-video rounded-2xl bg-gray-100 border border-border overflow-hidden"
+            className="aspect-video rounded-2xl bg-surface border border-border overflow-hidden"
             role="img"
             aria-label={`Visual proof for ${study.clientName} case study`}
           >
@@ -73,7 +73,7 @@ export function CaseStudyContent({ study }: CaseStudyContentProps) {
       </SectionWrapper>
 
       {/* Strategy */}
-      <SectionWrapper className="bg-gray-50/50">
+      <SectionWrapper className="bg-surface/50">
         <Container>
           <div className="max-w-3xl mx-auto">
             <motion.div
@@ -105,7 +105,7 @@ export function CaseStudyContent({ study }: CaseStudyContentProps) {
                 <motion.div
                   key={i}
                   variants={fadeInUp}
-                  className="flex items-start gap-4 p-4 rounded-xl bg-white border border-border"
+                  className="flex items-start gap-4 p-4 rounded-xl bg-background border border-border"
                 >
                   <span className="flex-shrink-0 w-8 h-8 rounded-full bg-gradient-primary flex items-center justify-center text-white text-body-sm font-bold">
                     {i + 1}
@@ -119,7 +119,7 @@ export function CaseStudyContent({ study }: CaseStudyContentProps) {
       </SectionWrapper>
 
       {/* Results */}
-      <SectionWrapper className="bg-gray-50/50">
+      <SectionWrapper className="bg-surface/50">
         <Container>
           <div className="max-w-3xl mx-auto">
             <h2 className="text-h2 text-foreground mb-8 text-center">Results</h2>
@@ -134,7 +134,7 @@ export function CaseStudyContent({ study }: CaseStudyContentProps) {
                 <motion.div
                   key={i}
                   variants={fadeInUp}
-                  className="text-center p-6 rounded-2xl bg-white border border-border shadow-soft"
+                  className="text-center p-6 rounded-2xl bg-background border border-border shadow-soft dark:shadow-soft-dark"
                 >
                   <p className="text-h2 text-primary font-bold">{result.value}</p>
                   <p className="text-body-sm text-secondary mt-1">{result.metric}</p>

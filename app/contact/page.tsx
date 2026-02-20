@@ -76,7 +76,7 @@ export default function ContactPage() {
               className="lg:col-span-3"
             >
               {isSubmitted ? (
-                <div className="p-8 rounded-2xl bg-green-50 border border-green-200 text-center">
+                <div className="p-8 rounded-2xl bg-green-500/5 border border-green-500/10 dark:bg-green-500/10 dark:border-green-500/20 text-center">
                   <CheckCircle className="h-12 w-12 text-green-500 mx-auto mb-4" />
                   <h2 className="text-h3 text-foreground mb-2">Message Sent</h2>
                   <p className="text-body text-secondary">

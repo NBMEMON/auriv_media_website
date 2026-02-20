@@ -28,7 +28,7 @@ export function ResultsSection({ title, outcomes }: ResultsSectionProps) {
             <motion.div
               key={i}
               variants={fadeInUp}
-              className="flex items-start gap-3 p-4 rounded-xl bg-green-50/50 border border-green-100"
+              className="flex items-start gap-3 p-4 rounded-xl bg-green-500/5 border border-green-500/10 dark:bg-green-500/10 dark:border-green-500/20"
             >
               <TrendingUp className="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0" />
               <p className="text-body text-foreground font-medium">{outcome}</p>

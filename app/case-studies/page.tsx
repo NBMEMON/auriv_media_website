@@ -29,8 +29,8 @@ export default function CaseStudiesPage() {
             {caseStudies.map((study) => (
               <motion.div key={study.id} variants={fadeInUp}>
                 <Link href={`/case-studies/${study.slug}`}>
-                  <div className="group rounded-2xl border border-border bg-white overflow-hidden shadow-soft hover:shadow-glow transition-all duration-300 hover:-translate-y-1">
-                    <div className="aspect-video bg-gray-100 relative overflow-hidden" role="img" aria-label={`${study.clientName} project preview`}>
+                  <div className="group rounded-2xl border border-border bg-background overflow-hidden shadow-soft dark:shadow-soft-dark hover:shadow-glow transition-all duration-300 hover:-translate-y-1">
+                    <div className="aspect-video bg-surface relative overflow-hidden" role="img" aria-label={`${study.clientName} project preview`}>
                       <div className="absolute inset-0 bg-gradient-primary opacity-10 group-hover:opacity-20 transition-opacity" />
                     </div>
                     <div className="p-6">

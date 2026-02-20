@@ -6,6 +6,8 @@ import { Container } from '@/components/layout/container'
 import { SectionWrapper } from '@/components/layout/section-wrapper'
 import { SectionHeader } from '@/components/sections/section-header'
 import { CTABlock } from '@/components/sections/cta-block'
+import { AboutIllustration } from '@/components/illustrations/about-illustration'
+import { FloatingShapes } from '@/components/illustrations/floating-shapes'
 import { fadeInUp, staggerContainer, viewportConfig } from '@/lib/animations'
 
 const values = [
@@ -35,8 +37,9 @@ export default function AboutPage() {
   return (
     <>
       {/* Mission & Vision */}
-      <SectionWrapper className="pt-24 md:pt-32">
-        <Container className="text-center">
+      <SectionWrapper className="pt-24 md:pt-32 relative">
+        <FloatingShapes variant="sparse" />
+        <Container className="text-center relative">
           <motion.div initial="hidden" animate="visible" variants={staggerContainer}>
             <motion.h1 variants={fadeInUp} className="text-h1 md:text-display text-foreground">
               Building Brands That{' '}
@@ -47,6 +50,20 @@ export default function AboutPage() {
               for businesses in Pakistan. We combine AI-powered strategy with
               creative excellence to build brands that grow, convert, and lead.
             </motion.p>
+          </motion.div>
+        </Container>
+      </SectionWrapper>
+
+      {/* AI Illustration */}
+      <SectionWrapper className="py-8">
+        <Container>
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6 }}
+          >
+            <AboutIllustration />
           </motion.div>
         </Container>
       </SectionWrapper>
@@ -84,7 +101,7 @@ export default function AboutPage() {
       </SectionWrapper>
 
       {/* AI-Driven Approach */}
-      <SectionWrapper className="bg-gray-50/50">
+      <SectionWrapper className="bg-surface/50">
         <Container>
           <div className="max-w-3xl mx-auto text-center">
             <SectionHeader
@@ -132,7 +149,7 @@ export default function AboutPage() {
               <motion.div
                 key={i}
                 variants={fadeInUp}
-                className="p-6 rounded-2xl bg-white border border-border shadow-soft"
+                className="p-6 rounded-2xl bg-background border border-border shadow-soft dark:shadow-soft-dark"
               >
                 <value.icon className="h-8 w-8 text-primary mb-4" />
                 <h3 className="text-h4 text-foreground mb-2">{value.title}</h3>

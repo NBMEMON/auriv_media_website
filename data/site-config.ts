@@ -9,9 +9,18 @@ export const siteConfig: SiteConfig = {
   email: 'aurivmediaservices@gmail.com',
   whatsappNumber: '+923283491691',
   whatsappMessage: 'Hi Auriv Media, I want to discuss a project.',
-  calendlyUrl:
-    process.env.NEXT_PUBLIC_CALENDLY_URL ||
-    'https://calendly.com/aurivmedia/strategy-call',
+  bookingWhatsappMessage: `Hi Auriv Media! I'd like to book a strategy call.
+
+*Name:* {{name}}
+*Email:* {{email}}
+*Phone:* {{phone}}
+*Business:* {{businessName}}
+*Service Interest:* {{serviceInterest}}
+*Preferred Date:* {{preferredDate}}
+*Preferred Time:* {{preferredTime}}
+
+*Project Details:*
+{{description}}`,
   socialLinks: {
     instagram: 'https://instagram.com/auriv_media',
     facebook: 'https://facebook.com/aurivmedia',
